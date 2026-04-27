@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Blog | SM Agency</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">SM</a>
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+      <nav id="nav-list">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Blog Hero -->
+  <section class="services-intro section-padding">
+    <div class="container">
+      <h2>Our Blog</h2>
+      <p>Insights, trends, and creative stories from the world of design and technology.</p>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section class="container section-padding">
+    <div class="portfolio-grid" style="margin-top: 0;">
+      <!-- Post 1 -->
+      <div class="portfolio-card">
+        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+        <div class="portfolio-info">
+          <p style="font-size: 12px; color: var(--accent-green); margin-bottom: 10px; font-weight: 600;">DESIGN | MARCH 2026</p>
+          <h3>The Future of Minimalist Design</h3>
+          <p>Exploring how "less is more" continues to redefine the digital experience in 2026.</p>
+          <a href="#" style="display: block; margin-top: 20px; font-weight: 600; color: var(--text-dark);">Read More →</a>
+        </div>
+      </div>
+      <!-- Post 2 -->
+      <div class="portfolio-card">
+        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+        <div class="portfolio-info">
+          <p style="font-size: 12px; color: var(--accent-green); margin-bottom: 10px; font-weight: 600;">TECH | FEB 2026</p>
+          <h3>Impact of AI on Creative Agencies</h3>
+          <p>How we leverage AI tools to enhance our creative workflows and deliver better results.</p>
+          <a href="#" style="display: block; margin-top: 20px; font-weight: 600; color: var(--text-dark);">Read More →</a>
+        </div>
+      </div>
+      <!-- Post 3 -->
+      <div class="portfolio-card">
+        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+        <div class="portfolio-info">
+          <p style="font-size: 12px; color: var(--accent-green); margin-bottom: 10px; font-weight: 600;">BRANDING | JAN 2026</p>
+          <h3>Building a Memorable Brand Identity</h3>
+          <p>Step-by-step guide to creating a brand that resonates with your audience.</p>
+          <a href="#" style="display: block; margin-top: 20px; font-weight: 600; color: var(--text-dark);">Read More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="newsletter-content">
+      <h2>Stay Updated</h2>
+      <p>Join our newsletter for fresh insights and exclusive offers from sm.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacts</h4>
+          <ul>
+            <li><a href="mailto:chshawal0069@gmail.com">chshawal0069@gmail.com</a></li>
+            <li><a href="tel:+123456789">+123456789</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Socials</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Subscribe</h4>
+          <form class="newsletter-form" style="flex-direction: column; gap: 15px;">
+            <input type="email" placeholder="Email *" required style="width: 100%;">
+            <button type="submit" style="width: 100%;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 SM. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.getElementById('nav-list');
+
+    mobileMenu.addEventListener('click', () => {
+      navList.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

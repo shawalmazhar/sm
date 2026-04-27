@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | SM Agency</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">SM</a>
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+      <nav id="nav-list">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contact Hero -->
+  <section class="services-intro section-padding">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Have a project in mind? We'd love to hear from you. Let's build something extraordinary together.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info -->
+  <section class="container section-padding">
+    <div style="display: flex; gap: 80px;">
+      <!-- Contact Form -->
+      <div style="flex: 2;">
+        <form style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="display: flex; gap: 20px;">
+            <input type="text" placeholder="Name *" required style="flex: 1; padding: 15px; border: 1px solid var(--bg-mint); border-radius: 5px;">
+            <input type="email" placeholder="Email *" required style="flex: 1; padding: 15px; border: 1px solid var(--bg-mint); border-radius: 5px;">
+          </div>
+          <input type="text" placeholder="Subject" style="padding: 15px; border: 1px solid var(--bg-mint); border-radius: 5px;">
+          <textarea placeholder="Message *" required rows="6" style="padding: 15px; border: 1px solid var(--bg-mint); border-radius: 5px;"></textarea>
+          <button type="submit" class="btn-action" style="align-self: flex-start; padding: 15px 50px; background: var(--accent-green); color: #fff; border: none;">Send Message</button>
+        </form>
+      </div>
+      <!-- Contact Info -->
+      <div style="flex: 1;">
+        <div style="margin-bottom: 40px;">
+          <h4 style="margin-bottom: 15px;">Email Us</h4>
+          <p style="color: var(--accent-green); font-weight: 600;">chshawal0069@gmail.com</p>
+        </div>
+        <div style="margin-bottom: 40px;">
+          <h4 style="margin-bottom: 15px;">Call Us</h4>
+          <p style="color: var(--accent-green); font-weight: 600;">+123456789</p>
+        </div>
+        <div style="margin-bottom: 40px;">
+          <h4 style="margin-bottom: 15px;">Visit Us</h4>
+          <p>Digital Plaza, Floor 4,<br>Creative District, PK</p>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 15px;">Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="copyright" style="border-top: none; padding-top: 0;">
+        © 2026 SM. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.getElementById('nav-list');
+
+    mobileMenu.addEventListener('click', () => {
+      navList.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
